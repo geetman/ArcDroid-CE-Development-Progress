@@ -1,8 +1,10 @@
 # ArcDroid
 
+[https://geetman.github.io/ArcDroid-CE-Development-Progress/](https://geetman.github.io/ArcDroid-CE-Development-Progress/)
+
 ArcDroid is the working name for a personal AI development workspace. The idea is simple: describe a project once, and ArcDroid sets up a **project station** where you can plan with an assistant, delegate implementation, and gather references. Each role gets its own conversation, tools, and permissions. You decide which decisions to keep and which ones the agents can make on their own.
 
-**Current status — project planning.** You can explore the roadmap and edit the feature inventory today. The desktop assistant, agent runtime, and project stations are planned. The first implementation target is a private workspace that can carry a small development task from discussion to a tested change.
+**Current status — Pre Development.** You can explore the roadmap and edit the feature inventory today. The desktop assistant, agent runtime, and project stations are planned. The first implementation target is a private workspace that can carry a small development task from discussion to a tested change.
 
 ## What a project station would feel like
 
